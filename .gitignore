@@ -1,3 +1,13 @@
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+.databricks/
+__pycache__/
+.venv/
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

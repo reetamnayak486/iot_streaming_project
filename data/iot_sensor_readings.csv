@@ -1,0 +1,51 @@
+event_id,event_timestamp,device_id,device_type,location,floor,temperature_c,humidity_pct,pressure_hpa,co2_ppm,motion_detected,battery_level_pct,signal_strength_dbm,alert_triggered
+EVT-00001,2024-05-01 00:00:15,DEV-A01,Temperature Sensor,Building-A,1,22.5,55,1012,410,No,95,-65,No
+EVT-00002,2024-05-01 00:00:30,DEV-A02,Motion Sensor,Building-A,1,23.1,57,1011,415,Yes,88,-70,No
+EVT-00003,2024-05-01 00:00:45,DEV-A03,Air Quality Monitor,Building-A,2,21.8,60,1013,480,No,92,-68,No
+EVT-00004,2024-05-01 00:01:00,DEV-B01,Temperature Sensor,Building-B,1,24.2,52,1010,420,No,78,-72,No
+EVT-00005,2024-05-01 00:01:15,DEV-B02,Motion Sensor,Building-B,2,23.8,54,1012,430,No,85,-67,No
+EVT-00006,2024-05-01 00:01:30,DEV-A04,Air Quality Monitor,Building-A,3,22.0,58,1011,510,Yes,90,-66,Yes
+EVT-00007,2024-05-01 00:01:45,DEV-C01,Temperature Sensor,Building-C,1,19.5,65,1014,390,No,96,-63,No
+EVT-00008,2024-05-01 00:02:00,DEV-C02,Motion Sensor,Building-C,1,20.1,63,1013,395,Yes,87,-71,No
+EVT-00009,2024-05-01 00:02:15,DEV-A01,Temperature Sensor,Building-A,1,22.8,56,1012,412,No,95,-65,No
+EVT-00010,2024-05-01 00:02:30,DEV-B03,Air Quality Monitor,Building-B,1,24.5,51,1010,550,No,82,-74,Yes
+EVT-00011,2024-05-01 00:02:45,DEV-A02,Motion Sensor,Building-A,1,23.3,58,1011,418,No,87,-70,No
+EVT-00012,2024-05-01 00:03:00,DEV-D01,Temperature Sensor,Building-D,1,26.0,48,1009,440,No,72,-76,No
+EVT-00013,2024-05-01 00:03:15,DEV-D02,Motion Sensor,Building-D,2,25.5,50,1010,435,Yes,80,-73,No
+EVT-00014,2024-05-01 00:03:30,DEV-C03,Air Quality Monitor,Building-C,2,19.8,64,1014,400,No,93,-64,No
+EVT-00015,2024-05-01 00:03:45,DEV-A05,Temperature Sensor,Building-A,4,21.5,59,1012,420,No,91,-69,No
+EVT-00016,2024-05-01 00:04:00,DEV-B01,Temperature Sensor,Building-B,1,24.8,53,1010,425,No,77,-72,No
+EVT-00017,2024-05-01 00:04:15,DEV-A03,Air Quality Monitor,Building-A,2,22.2,61,1013,490,No,91,-68,No
+EVT-00018,2024-05-01 00:04:30,DEV-D03,Air Quality Monitor,Building-D,1,26.5,47,1009,580,Yes,69,-77,Yes
+EVT-00019,2024-05-01 00:04:45,DEV-C01,Temperature Sensor,Building-C,1,19.2,66,1015,388,No,96,-63,No
+EVT-00020,2024-05-01 00:05:00,DEV-B04,Motion Sensor,Building-B,3,23.5,55,1011,432,Yes,83,-70,No
+EVT-00021,2024-05-01 00:05:15,DEV-A01,Temperature Sensor,Building-A,1,23.2,57,1012,416,No,94,-65,No
+EVT-00022,2024-05-01 00:05:30,DEV-E01,Temperature Sensor,Building-E,1,28.0,44,1008,460,No,65,-79,Yes
+EVT-00023,2024-05-01 00:05:45,DEV-E02,Motion Sensor,Building-E,1,28.5,43,1007,465,Yes,62,-80,Yes
+EVT-00024,2024-05-01 00:06:00,DEV-A04,Air Quality Monitor,Building-A,3,22.5,59,1011,505,No,89,-66,No
+EVT-00025,2024-05-01 00:06:15,DEV-B02,Motion Sensor,Building-B,2,24.0,54,1012,428,No,84,-67,No
+EVT-00026,2024-05-01 00:06:30,DEV-C04,Temperature Sensor,Building-C,3,20.5,62,1013,398,No,90,-65,No
+EVT-00027,2024-05-01 00:06:45,DEV-D01,Temperature Sensor,Building-D,1,27.0,46,1009,445,No,71,-76,No
+EVT-00028,2024-05-01 00:07:00,DEV-A06,Motion Sensor,Building-A,5,21.0,60,1012,422,Yes,88,-70,No
+EVT-00029,2024-05-01 00:07:15,DEV-E03,Air Quality Monitor,Building-E,2,29.0,42,1007,610,No,58,-81,Yes
+EVT-00030,2024-05-01 00:07:30,DEV-B03,Air Quality Monitor,Building-B,1,25.0,52,1010,545,No,81,-74,No
+EVT-00031,2024-05-01 00:07:45,DEV-C02,Motion Sensor,Building-C,1,20.0,63,1013,393,No,86,-71,No
+EVT-00032,2024-05-01 00:08:00,DEV-A01,Temperature Sensor,Building-A,1,22.6,56,1012,411,No,94,-65,No
+EVT-00033,2024-05-01 00:08:15,DEV-D04,Motion Sensor,Building-D,3,26.2,49,1009,440,Yes,75,-75,No
+EVT-00034,2024-05-01 00:08:30,DEV-B05,Temperature Sensor,Building-B,4,23.9,53,1011,430,No,80,-71,No
+EVT-00035,2024-05-01 00:08:45,DEV-E01,Temperature Sensor,Building-E,1,29.5,41,1007,470,No,63,-80,Yes
+EVT-00036,2024-05-01 00:09:00,DEV-A03,Air Quality Monitor,Building-A,2,22.0,60,1013,488,No,90,-68,No
+EVT-00037,2024-05-01 00:09:15,DEV-C05,Air Quality Monitor,Building-C,4,19.5,65,1014,402,No,92,-64,No
+EVT-00038,2024-05-01 00:09:30,DEV-E04,Motion Sensor,Building-E,2,28.8,43,1007,468,Yes,60,-81,Yes
+EVT-00039,2024-05-01 00:09:45,DEV-D02,Motion Sensor,Building-D,2,25.8,50,1010,438,No,79,-73,No
+EVT-00040,2024-05-01 00:10:00,DEV-A05,Temperature Sensor,Building-A,4,21.8,59,1012,418,No,90,-69,No
+EVT-00041,2024-05-01 00:10:15,DEV-B01,Temperature Sensor,Building-B,1,25.1,52,1010,428,No,76,-72,No
+EVT-00042,2024-05-01 00:10:30,DEV-E05,Air Quality Monitor,Building-E,3,30.0,40,1006,650,No,55,-82,Yes
+EVT-00043,2024-05-01 00:10:45,DEV-A02,Motion Sensor,Building-A,1,23.5,57,1011,414,Yes,86,-70,No
+EVT-00044,2024-05-01 00:11:00,DEV-C01,Temperature Sensor,Building-C,1,19.0,67,1015,386,No,95,-63,No
+EVT-00045,2024-05-01 00:11:15,DEV-D05,Air Quality Monitor,Building-D,4,27.2,46,1009,560,No,68,-77,Yes
+EVT-00046,2024-05-01 00:11:30,DEV-B04,Motion Sensor,Building-B,3,24.2,54,1011,433,No,82,-70,No
+EVT-00047,2024-05-01 00:11:45,DEV-A04,Air Quality Monitor,Building-A,3,22.3,58,1011,508,No,88,-66,No
+EVT-00048,2024-05-01 00:12:00,DEV-E02,Motion Sensor,Building-E,1,29.2,42,1007,472,No,61,-80,Yes
+EVT-00049,2024-05-01 00:12:15,DEV-C03,Air Quality Monitor,Building-C,2,20.0,63,1014,404,No,91,-64,No
+EVT-00050,2024-05-01 00:12:30,DEV-A01,Temperature Sensor,Building-A,1,22.9,56,1012,413,No,93,-65,No
