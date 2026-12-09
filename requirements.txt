@@ -3,3 +3,4 @@ azure-identity
 azure-monitor-ingestion
 pandas
 pytest
+azure-keyvault-secrets
